@@ -1,0 +1,1 @@
+Welcome to the athena-ide-atom wiki!
